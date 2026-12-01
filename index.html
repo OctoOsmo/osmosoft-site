@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-ru="osmosoft — приложения и инструменты Александра Татаринцева">osmosoft — apps and tools by Aleksandr Tatarintsev</title>
-  <meta name="description" content="osmosoft is a one-person studio. Aleksandr Tatarintsev makes small, careful apps for Mac, Windows and iPhone, and tools for developers.">
-  <meta property="og:title" content="osmosoft">
-  <meta property="og:description" content="Small, careful apps for Mac, Windows and iPhone, and tools for developers. Made by one person.">
+  <title data-ru="Александр Татаринцев — инженер-программист">Aleksandr Tatarintsev — software engineer</title>
+  <meta name="description" content="Aleksandr Tatarintsev: senior Java engineer and team lead with 15+ years in production systems, who also designs, builds and ships his own apps for iPhone, Mac and Windows, and tools for developers.">
+  <meta property="og:title" content="Aleksandr Tatarintsev — software engineer">
+  <meta property="og:description" content="Senior Java engineer and team lead. I build apps that work with what you already have.">
   <meta property="og:url" content="https://osmosoft.app/">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:image" content="https://osmosoft.app/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -18,97 +18,205 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script src="lang.js"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Aleksandr Tatarintsev","jobTitle":"Senior Software Engineer","url":"https://osmosoft.app/","address":{"@type":"PostalAddress","addressLocality":"Belgrade","addressCountry":"RS"},"sameAs":["https://www.linkedin.com/in/ttrntsv/","https://github.com/OctoOsmo"],"alumniOf":"Voronezh State University"}
+  </script>
 </head>
 <body>
   <div class="shell">
     <nav aria-label="Primary navigation">
       <a class="brand" href="/"><img src="favicon.svg" alt="" width="26" height="26">osmosoft</a>
       <div class="nav-links">
-        <a href="#work" data-only="en">Work</a>
-        <a href="#about" data-only="en">About</a>
-        <a href="#work" data-only="ru">Проекты</a>
-        <a href="#about" data-only="ru">Обо мне</a>
+        <a href="#work"><span data-only="en">Projects</span><span data-only="ru">Проекты</span></a>
+        <a href="#experience"><span data-only="en">Experience</span><span data-only="ru">Опыт</span></a>
+        <a href="#contact"><span data-only="en">Contact</span><span data-only="ru">Контакты</span></a>
         <span class="lang-switch" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ru">RU</button></span>
       </div>
     </nav>
 
     <header class="hero">
-      <p class="eyebrow" data-only="en">A one-person studio</p>
-      <p class="eyebrow" data-only="ru">Студия из одного человека</p>
-      <h1 data-only="en">Small tools that fix one thing properly.</h1>
-      <h1 data-only="ru">Небольшие инструменты, которые хорошо решают одну задачу.</h1>
-      <p class="lede" data-only="en">I'm Aleksandr Tatarintsev. I make apps for Mac, Windows and iPhone, and tools for developers. Each one starts with something that annoyed me, and stays small enough to be done well.</p>
-      <p class="lede" data-only="ru">Я Александр Татаринцев. Делаю приложения для Mac, Windows и iPhone и инструменты для разработчиков. Каждое начинается с того, что мешало мне самому, и остаётся достаточно небольшим, чтобы сделать его хорошо.</p>
+      <p class="eyebrow"><span data-only="en">Aleksandr Tatarintsev · Software engineer · Belgrade</span><span data-only="ru">Александр Татаринцев · Инженер-программист · Белград</span></p>
+      <h1 data-only="en">I build apps that work with what you already have.</h1>
+      <h1 data-only="ru">Я делаю приложения, которые работают с тем, что у вас уже есть.</h1>
+      <p class="lede" data-only="en">By day, a senior Java engineer and team lead with 15+ years in production systems: banking, travel, logistics, telecom. In my own time I design, build and ship apps end to end, from the first sketch to the store listing, payments and support. Photos become a travel history, typing becomes the right keyboard layout, code becomes a map of the service. Nothing to fill in by hand.</p>
+      <p class="lede" data-only="ru">Днём — senior Java-инженер и тимлид, 15+ лет в продакшен-системах: банки, туризм, логистика, телеком. В своё время придумываю, делаю и выпускаю приложения целиком: от первого наброска до страницы в сторе, оплаты и поддержки. Фото превращаются в историю поездок, набранный текст — в нужную раскладку, код — в карту сервиса. Ничего не нужно заполнять руками.</p>
+      <p class="cta">
+        <a class="button" href="https://www.linkedin.com/in/ttrntsv/">LinkedIn</a>
+        <a class="button button-alt" href="https://github.com/OctoOsmo">GitHub</a>
+        <a class="button button-alt" href="mailto:octoosmo@gmail.com">octoosmo@gmail.com</a>
+      </p>
+      <p class="open" data-only="en"><span class="dot"></span>Open to new roles: Belgrade, remote or relocation</p>
+      <p class="open" data-only="ru"><span class="dot"></span>Открыт к новым предложениям: Белград, удалённо или с переездом</p>
     </header>
 
-    <main id="work" class="projects">
-      <article class="project" style="--tint: 47 111 208">
-        <img class="icon" src="icons/switcher.png" alt="" width="72" height="72">
-        <div class="body">
-          <p class="platform"><span data-only="en">Mac · Windows</span><span data-only="ru">Mac · Windows</span></p>
-          <h2>OsmoSwitcher</h2>
-          <p data-only="en">Notices a word typed in the wrong keyboard layout and retypes it in the right one: <em>ghbdtn</em> becomes <em>привет</em>. A small model on the device reads the whole line, so commands and names stay as typed.</p>
-          <p data-only="ru">Замечает слово, набранное не в той раскладке, и перепечатывает его в нужной: <em>ghbdtn</em> становится <em>привет</em>. Небольшая модель на устройстве читает всю строку, поэтому команды и имена остаются как есть.</p>
-          <p class="links"><a class="button" href="https://switcher.osmosoft.app/">switcher.osmosoft.app</a></p>
-        </div>
-      </article>
+    <dl class="facts">
+      <div><dt>15+</dt><dd data-only="en">years building software</dd><dd data-only="ru">лет в разработке</dd></div>
+      <div><dt>22</dt><dd data-only="en">App Store releases in 2026</dd><dd data-only="ru">релиза в App Store в 2026</dd></div>
+      <div><dt>4</dt><dd data-only="en">platforms: iPhone, Mac, Windows, web</dd><dd data-only="ru">платформы: iPhone, Mac, Windows, веб</dd></div>
+      <div><dt>1</dt><dd data-only="en">person: design, code, release, support</dd><dd data-only="ru">человек: дизайн, код, релиз, поддержка</dd></div>
+    </dl>
 
-      <article class="project" style="--tint: 64 160 140">
-        <img class="icon" src="icons/presence.jpg" alt="" width="72" height="72">
-        <div class="body">
-          <p class="platform">iPhone</p>
-          <h2>Presence</h2>
-          <p data-only="en">Counts the days you spent in each country from the geotags already in your photos. Schengen 90/180, the 183-day tax rule, and your passports and visas read from a photograph. Entirely on the device.</p>
-          <p data-only="ru">Считает дни в каждой стране по геотегам фотографий, которые у вас уже есть. Шенген 90/180, правило 183 дней для налогового резидентства, паспорта и визы распознаются с фото. Всё считается на устройстве.</p>
-          <p class="links"><a class="button" href="https://apps.apple.com/app/id6813907705">App Store</a></p>
-        </div>
-      </article>
+    <section id="work" class="section">
+      <h2 data-only="en">Projects</h2>
+      <h2 data-only="ru">Проекты</h2>
+      <p class="section-lede" data-only="en">Designed, built and released by me alone. Each one started with something that got in my own way.</p>
+      <p class="section-lede" data-only="ru">Придуманы, сделаны и выпущены мной в одиночку. Каждый начался с того, что мешало мне самому.</p>
 
-      <article class="project" style="--tint: 150 110 220">
-        <img class="icon" src="icons/seeyousoon.jpg" alt="" width="72" height="72">
-        <div class="body">
-          <p class="platform">iPhone</p>
-          <h2>See You Soon</h2>
-          <p data-only="en">Countdowns for the moments that matter: a trip, a reunion, a wedding. Your own photo and font, widgets on the home screen, events you can share with friends, and impressions with the day's photos afterwards.</p>
-          <p data-only="ru">Обратный отсчёт до важных моментов: поездки, встречи, свадьбы. Своё фото и шрифт, виджеты на экране «Домой», события, которыми можно поделиться с друзьями, а после — впечатления с фотографиями этого дня.</p>
-          <p class="links"><a class="button" href="https://seeyousoon.events/">App Store</a></p>
-        </div>
-      </article>
+      <div class="projects">
+        <article class="project" style="--tint: 47 111 208">
+          <img class="icon" src="icons/switcher.png" alt="" width="64" height="64">
+          <div class="body">
+            <p class="platform">Mac · Windows</p>
+            <h3>OsmoSwitcher</h3>
+            <p data-only="en">Fixes words typed in the wrong keyboard layout as you type: <em>ghbdtn</em> becomes <em>привет</em>. A small neural network I trained on my own corpus reads the whole line, so commands and names stay as typed.</p>
+            <p data-only="ru">Исправляет слова, набранные не в той раскладке, прямо при наборе: <em>ghbdtn</em> становится <em>привет</em>. Небольшая нейросеть, которую я обучил на собственном корпусе, читает всю строку, поэтому команды и имена остаются как есть.</p>
+            <ul class="stack"><li>Swift</li><li>C# / WinForms</li><li>PyTorch → Core ML (GRU)</li><li>Cloudflare Workers + D1</li><li>Payments, licensing</li></ul>
+            <p class="fact" data-only="en">In the Microsoft Store; Mac version in App Store review. Its own license server and checkout.</p>
+            <p class="fact" data-only="ru">В Microsoft Store; версия для Mac на ревью в App Store. Свой сервер лицензий и приём оплаты.</p>
+            <p class="links"><a href="https://switcher.osmosoft.app/">switcher.osmosoft.app</a></p>
+          </div>
+        </article>
 
-      <article class="project" style="--tint: 120 92 245">
-        <img class="icon icon-svg" src="icons/visualizer.svg" alt="" width="72" height="72">
-        <div class="body">
-          <p class="platform"><span data-only="en">Web · IntelliJ plugin</span><span data-only="ru">Веб · плагин для IntelliJ</span></p>
-          <h2>Service Visualizer</h2>
-          <p data-only="en">A zoomable map of how a service works: neighbours, components, the rules inside them and every end-to-end flow. AI agents draw it from the code; the IntelliJ plugin keeps it next to the code and checks it.</p>
-          <p data-only="ru">Масштабируемая карта того, как устроен сервис: соседи, компоненты, правила внутри них и сквозные сценарии. Схему рисуют ИИ-агенты по коду, а плагин для IntelliJ показывает её рядом с кодом и сверяет с ним.</p>
-          <p class="links"><a class="button" href="https://visualizer.osmosoft.app/">visualizer.osmosoft.app</a></p>
-        </div>
-      </article>
-    </main>
+        <article class="project" style="--tint: 64 160 140">
+          <img class="icon" src="icons/presence.jpg" alt="" width="64" height="64">
+          <div class="body">
+            <p class="platform">iPhone</p>
+            <h3>Presence</h3>
+            <p data-only="en">Counts the days you spent in each country from the geotags already in your photos: Schengen 90/180, the 183-day tax rule. Reads passports and visas from a photo and checks the machine-readable lines by their check digits. Shows an honest range instead of invented precision.</p>
+            <p data-only="ru">Считает дни в каждой стране по геотегам фотографий, которые у вас уже есть: Шенген 90/180, правило 183 дней. Распознаёт паспорта и визы с фото и проверяет машиночитаемые строки по контрольным цифрам. Показывает честный диапазон вместо выдуманной точности.</p>
+            <ul class="stack"><li>SwiftUI</li><li>SwiftData</li><li>Vision (OCR)</li><li>CloudKit</li><li>On-device only</li></ul>
+            <p class="fact" data-only="en">7 App Store releases since September 2026, plus free stay calculators on the web.</p>
+            <p class="fact" data-only="ru">7 релизов в App Store с сентября 2026 и бесплатные калькуляторы пребывания на сайте.</p>
+            <p class="links"><a href="https://apps.apple.com/app/id6813907705">App Store</a><a href="https://octoosmo.github.io/presence-pages/">Website</a></p>
+          </div>
+        </article>
 
-    <section id="about" class="about">
-      <div>
-        <h2 data-only="en">How I build</h2>
-        <h2 data-only="ru">Как я делаю</h2>
+        <article class="project" style="--tint: 150 110 220">
+          <img class="icon" src="icons/seeyousoon.jpg" alt="" width="64" height="64">
+          <div class="body">
+            <p class="platform">iPhone</p>
+            <h3>See You Soon</h3>
+            <p data-only="en">Countdowns for the moments that matter, with your own photo and font, home-screen widgets and impressions with the day's photos afterwards. Events can be shared: friends join from the app or from a browser.</p>
+            <p data-only="ru">Обратный отсчёт до важных моментов: своё фото и шрифт, виджеты на экране «Домой», а после события — впечатления с фотографиями этого дня. Событиями можно делиться: друзья присоединяются из приложения или из браузера.</p>
+            <ul class="stack"><li>SwiftUI</li><li>WidgetKit</li><li>CloudKit sharing</li><li>Cloudflare Workers</li></ul>
+            <p class="fact" data-only="en">15 App Store releases since May 2026; a curated catalog of events in five cities.</p>
+            <p class="fact" data-only="ru">15 релизов в App Store с мая 2026; каталог событий в пяти городах.</p>
+            <p class="links"><a href="https://seeyousoon.events/">App Store</a></p>
+          </div>
+        </article>
+
+        <article class="project" style="--tint: 120 92 245">
+          <img class="icon icon-svg" src="icons/visualizer.svg" alt="" width="64" height="64">
+          <div class="body">
+            <p class="platform"><span data-only="en">Web · IntelliJ plugin · AI agents</span><span data-only="ru">Веб · плагин IntelliJ · ИИ-агенты</span></p>
+            <h3>Service Visualizer</h3>
+            <p data-only="en">A zoomable map of how a backend service works: neighbours, components, rules and every end-to-end flow. AI agents draw it from the code; the IntelliJ plugin keeps it next to the code and checks it against it.</p>
+            <p data-only="ru">Масштабируемая карта того, как устроен бэкенд-сервис: соседи, компоненты, правила и сквозные сценарии. Схему рисуют ИИ-агенты по коду, а плагин для IntelliJ держит её рядом с кодом и сверяет с ним.</p>
+            <ul class="stack"><li>Kotlin (IntelliJ Platform)</li><li>React Flow</li><li>LikeC4</li><li>Agent skills</li><li>GitHub Actions</li></ul>
+            <p class="fact" data-only="en">Works with Claude Code, Copilot CLI, Codex and Junie.</p>
+            <p class="fact" data-only="ru">Работает с Claude Code, Copilot CLI, Codex и Junie.</p>
+            <p class="links"><a href="https://visualizer.osmosoft.app/">visualizer.osmosoft.app</a></p>
+          </div>
+        </article>
       </div>
-      <ul data-only="en">
-        <li><strong>On your device.</strong> Your photos, documents and what you type stay with you. No account where one isn't needed.</li>
-        <li><strong>Honest numbers.</strong> When an app doesn't know for sure, it says so instead of guessing.</li>
-        <li><strong>English and Russian</strong> from the first release.</li>
-      </ul>
-      <ul data-only="ru">
-        <li><strong>На вашем устройстве.</strong> Фото, документы и то, что вы печатаете, остаются у вас. Без аккаунта там, где он не нужен.</li>
-        <li><strong>Честные цифры.</strong> Если приложение не знает наверняка, оно так и говорит, а не угадывает.</li>
-        <li><strong>Русский и английский</strong> с первого релиза.</li>
-      </ul>
+    </section>
+
+    <section class="section principles">
+      <h2 data-only="en">How I build</h2>
+      <h2 data-only="ru">Как я делаю</h2>
+      <div class="three">
+        <div>
+          <h3 data-only="en">From what you already have</h3><h3 data-only="ru">Из того, что уже есть</h3>
+          <p data-only="en">Photos, typing, code, a date. The app does the work of turning them into an answer, so nobody fills in a form.</p>
+          <p data-only="ru">Фото, набранный текст, код, дата. Приложение само превращает их в ответ, и никому не нужно заполнять формы.</p>
+        </div>
+        <div>
+          <h3 data-only="en">Quiet and honest</h3><h3 data-only="ru">Тихо и честно</h3>
+          <p data-only="en">On the device, no accounts where none are needed. When an app isn't sure, it says so: 87–94 days, not a made-up 91.</p>
+          <p data-only="ru">На устройстве, без аккаунтов там, где они не нужны. Если приложение не уверено, оно так и говорит: 87–94 дня, а не выдуманные 91.</p>
+        </div>
+        <div>
+          <h3 data-only="en">For life in between</h3><h3 data-only="ru">Для жизни «между»</h3>
+          <p data-only="en">Between languages, countries and time zones. I live that way, so every app ships in English and Russian from the first release.</p>
+          <p data-only="ru">Между языками, странами и часовыми поясами. Я сам так живу, поэтому каждое приложение выходит на английском и русском с первого релиза.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 data-only="en">Experience</h2>
+      <h2 data-only="ru">Опыт</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">2017 — <span data-only="en">now</span><span data-only="ru">сейчас</span></div>
+          <div>
+            <h3>DataArt</h3>
+            <p class="role" data-only="en">Senior Java Developer · Team Lead · Mentor</p>
+            <p class="role" data-only="ru">Senior Java Developer · тимлид · ментор</p>
+            <ul data-only="en">
+              <li><strong>Logistics platform</strong> for a grocery retailer: led the team that tracks goods across warehouses. GCP, BigQuery, AWS, Java, Scala.</li>
+              <li><strong>Revenue management</strong> for the hospitality industry: led the team building the shared core: SCIM-compatible roles, property management, feature flags, audit. AWS, Java, TypeScript.</li>
+              <li><strong>Travel management</strong>: integration with a new GDS for booking hotels and tickets. Spring Boot.</li>
+              <li><strong>Video conferencing for education</strong>, open-sourced for the client: from the first discussion to staffing and delivery. Kotlin, Azure.</li>
+              <li><strong>Tax payments</strong> for a large bank's business clients, web and mobile. Kotlin, Spring Boot, PostgreSQL.</li>
+            </ul>
+            <ul data-only="ru">
+              <li><strong>Логистическая платформа</strong> для продуктовой сети: руководил командой, отвечающей за учёт товаров на складах. GCP, BigQuery, AWS, Java, Scala.</li>
+              <li><strong>Revenue management</strong> для гостиничного бизнеса: руководил командой общего ядра: роли по SCIM, управление объектами, фича-флаги, аудит. AWS, Java, TypeScript.</li>
+              <li><strong>Система для турагентства</strong>: интеграция с новой GDS для бронирования отелей и билетов. Spring Boot.</li>
+              <li><strong>Видеоконференции для образования</strong>, открытые в open source по просьбе клиента: от обсуждения идеи до набора команды и запуска. Kotlin, Azure.</li>
+              <li><strong>Оплата налогов</strong> для бизнес-клиентов крупного банка, веб и мобильное приложение. Kotlin, Spring Boot, PostgreSQL.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2016 — 2017</div>
+          <div>
+            <h3>Netcracker</h3>
+            <p class="role">Java Developer</p>
+            <p data-only="en">Order management for an international telecom operator: automatic processing of customer requests. Java, Spring, Oracle.</p>
+            <p data-only="ru">Управление заказами для международного телеком-оператора: автоматическая обработка заявок абонентов. Java, Spring, Oracle.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2010 — 2016</div>
+          <div>
+            <h3>DEXI Group · <span data-only="en">Voronezh State Medical University</span><span data-only="ru">Воронежский медицинский университет</span></h3>
+            <p class="role">Software Developer</p>
+            <p data-only="en">Real-time video analysis for a surveillance system: object detection and a GStreamer plugin in C and C++ with OpenCV.</p>
+            <p data-only="ru">Анализ видео в реальном времени для системы видеонаблюдения: детекция объектов и плагин GStreamer на C и C++ с OpenCV.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when"><span data-only="en">Education</span><span data-only="ru">Образование</span></div>
+          <div>
+            <h3 data-only="en">Voronezh State University</h3><h3 data-only="ru">Воронежский государственный университет</h3>
+            <p class="role" data-only="en">Master's degree, Computer Science and Computer Engineering</p>
+            <p class="role" data-only="ru">Магистр, информатика и вычислительная техника</p>
+          </div>
+        </li>
+      </ol>
+      <p class="more" data-only="en">Also a speaker and a mentor for developers at DataArt. Full history on <a href="https://www.linkedin.com/in/ttrntsv/">LinkedIn</a>.</p>
+      <p class="more" data-only="ru">Также спикер и ментор для разработчиков в DataArt. Полная история — в <a href="https://www.linkedin.com/in/ttrntsv/">LinkedIn</a>.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 data-only="en">Let's talk</h2>
+      <h2 data-only="ru">Давайте поговорим</h2>
+      <p data-only="en">About a role, a project or one of the apps.</p>
+      <p data-only="ru">О работе, проекте или одном из приложений.</p>
+      <p class="cta">
+        <a class="button" href="mailto:octoosmo@gmail.com">octoosmo@gmail.com</a>
+        <a class="button button-alt" href="https://www.linkedin.com/in/ttrntsv/">LinkedIn</a>
+        <a class="button button-alt" href="https://github.com/OctoOsmo">GitHub</a>
+      </p>
     </section>
 
     <footer>
-      <span>© 2026 osmosoft · <span data-only="en">Aleksandr Tatarintsev</span><span data-only="ru">Александр Татаринцев</span></span>
-      <span class="footer-links"><a href="mailto:octoosmo@gmail.com">octoosmo@gmail.com</a><a href="https://github.com/OctoOsmo">GitHub</a></span>
+      <span>© 2026 Aleksandr Tatarintsev · osmosoft</span>
+      <span>Belgrade, Serbia</span>
     </footer>
   </div>
 </body>
