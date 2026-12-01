@@ -316,3 +316,15 @@ nav { margin-bottom: clamp(40px, 6vw, 72px); }
 @media (max-width: 480px) { .brand { font-size: 1.25rem; } .brand img { width: 30px; height: 30px; } }
 @media (max-width: 720px) { .nav-links > a { display: none; } }
 @media (max-width: 900px) { .nav-links { gap: 18px; font-size: 0.98rem; } }
+/* Sticky header: a full-width frosted bar that shows once the page scrolls */
+.shell { padding-top: 0; }
+nav { position: sticky; top: 0; z-index: 10; padding: 14px 0; }
+nav::before {
+  content: ""; position: absolute; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); z-index: -1;
+  background: color-mix(in srgb, var(--background) 72%, transparent);
+  backdrop-filter: saturate(1.4) blur(16px); -webkit-backdrop-filter: saturate(1.4) blur(16px);
+  border-bottom: 1px solid var(--border);
+  opacity: 0; transition: opacity .2s;
+}
+html.scrolled nav::before { opacity: 1; }
+.section, .projects, [id] { scroll-margin-top: 84px; }
