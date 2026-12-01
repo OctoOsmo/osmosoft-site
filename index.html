@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-ru="osmosoft — приложения и инструменты Александра Татаринцева">osmosoft — apps and tools by Aleksandr Tatarintsev</title>
+  <meta name="description" content="osmosoft is a one-person studio. Aleksandr Tatarintsev makes small, careful apps for Mac, Windows and iPhone, and tools for developers.">
+  <meta property="og:title" content="osmosoft">
+  <meta property="og:description" content="Small, careful apps for Mac, Windows and iPhone, and tools for developers. Made by one person.">
+  <meta property="og:url" content="https://osmosoft.app/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://osmosoft.app/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script src="lang.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <nav aria-label="Primary navigation">
+      <a class="brand" href="/"><img src="favicon.svg" alt="" width="26" height="26">osmosoft</a>
+      <div class="nav-links">
+        <a href="#work" data-only="en">Work</a>
+        <a href="#about" data-only="en">About</a>
+        <a href="#work" data-only="ru">Проекты</a>
+        <a href="#about" data-only="ru">Обо мне</a>
+        <span class="lang-switch" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ru">RU</button></span>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <p class="eyebrow" data-only="en">A one-person studio</p>
+      <p class="eyebrow" data-only="ru">Студия из одного человека</p>
+      <h1 data-only="en">Small tools that fix one thing properly.</h1>
+      <h1 data-only="ru">Небольшие инструменты, которые хорошо решают одну задачу.</h1>
+      <p class="lede" data-only="en">I'm Aleksandr Tatarintsev. I make apps for Mac, Windows and iPhone, and tools for developers. Each one starts with something that annoyed me, and stays small enough to be done well.</p>
+      <p class="lede" data-only="ru">Я Александр Татаринцев. Делаю приложения для Mac, Windows и iPhone и инструменты для разработчиков. Каждое начинается с того, что мешало мне самому, и остаётся достаточно небольшим, чтобы сделать его хорошо.</p>
+    </header>
+
+    <main id="work" class="projects">
+      <article class="project" style="--tint: 47 111 208">
+        <img class="icon" src="icons/switcher.png" alt="" width="72" height="72">
+        <div class="body">
+          <p class="platform"><span data-only="en">Mac · Windows</span><span data-only="ru">Mac · Windows</span></p>
+          <h2>OsmoSwitcher</h2>
+          <p data-only="en">Notices a word typed in the wrong keyboard layout and retypes it in the right one: <em>ghbdtn</em> becomes <em>привет</em>. A small model on the device reads the whole line, so commands and names stay as typed.</p>
+          <p data-only="ru">Замечает слово, набранное не в той раскладке, и перепечатывает его в нужной: <em>ghbdtn</em> становится <em>привет</em>. Небольшая модель на устройстве читает всю строку, поэтому команды и имена остаются как есть.</p>
+          <p class="links"><a class="button" href="https://switcher.osmosoft.app/">switcher.osmosoft.app</a></p>
+        </div>
+      </article>
+
+      <article class="project" style="--tint: 64 160 140">
+        <img class="icon" src="icons/presence.jpg" alt="" width="72" height="72">
+        <div class="body">
+          <p class="platform">iPhone</p>
+          <h2>Presence</h2>
+          <p data-only="en">Counts the days you spent in each country from the geotags already in your photos. Schengen 90/180, the 183-day tax rule, and your passports and visas read from a photograph. Entirely on the device.</p>
+          <p data-only="ru">Считает дни в каждой стране по геотегам фотографий, которые у вас уже есть. Шенген 90/180, правило 183 дней для налогового резидентства, паспорта и визы распознаются с фото. Всё считается на устройстве.</p>
+          <p class="links"><a class="button" href="https://apps.apple.com/app/id6813907705">App Store</a></p>
+        </div>
+      </article>
+
+      <article class="project" style="--tint: 150 110 220">
+        <img class="icon" src="icons/seeyousoon.jpg" alt="" width="72" height="72">
+        <div class="body">
+          <p class="platform">iPhone</p>
+          <h2>See You Soon</h2>
+          <p data-only="en">Countdowns for the moments that matter: a trip, a reunion, a wedding. Your own photo and font, widgets on the home screen, events you can share with friends, and impressions with the day's photos afterwards.</p>
+          <p data-only="ru">Обратный отсчёт до важных моментов: поездки, встречи, свадьбы. Своё фото и шрифт, виджеты на экране «Домой», события, которыми можно поделиться с друзьями, а после — впечатления с фотографиями этого дня.</p>
+          <p class="links"><a class="button" href="https://seeyousoon.events/">App Store</a></p>
+        </div>
+      </article>
+
+      <article class="project" style="--tint: 120 92 245">
+        <img class="icon icon-svg" src="icons/visualizer.svg" alt="" width="72" height="72">
+        <div class="body">
+          <p class="platform"><span data-only="en">Web · IntelliJ plugin</span><span data-only="ru">Веб · плагин для IntelliJ</span></p>
+          <h2>Service Visualizer</h2>
+          <p data-only="en">A zoomable map of how a service works: neighbours, components, the rules inside them and every end-to-end flow. AI agents draw it from the code; the IntelliJ plugin keeps it next to the code and checks it.</p>
+          <p data-only="ru">Масштабируемая карта того, как устроен сервис: соседи, компоненты, правила внутри них и сквозные сценарии. Схему рисуют ИИ-агенты по коду, а плагин для IntelliJ показывает её рядом с кодом и сверяет с ним.</p>
+          <p class="links"><a class="button" href="https://visualizer.osmosoft.app/">visualizer.osmosoft.app</a></p>
+        </div>
+      </article>
+    </main>
+
+    <section id="about" class="about">
+      <div>
+        <h2 data-only="en">How I build</h2>
+        <h2 data-only="ru">Как я делаю</h2>
+      </div>
+      <ul data-only="en">
+        <li><strong>On your device.</strong> Your photos, documents and what you type stay with you. No account where one isn't needed.</li>
+        <li><strong>Honest numbers.</strong> When an app doesn't know for sure, it says so instead of guessing.</li>
+        <li><strong>English and Russian</strong> from the first release.</li>
+      </ul>
+      <ul data-only="ru">
+        <li><strong>На вашем устройстве.</strong> Фото, документы и то, что вы печатаете, остаются у вас. Без аккаунта там, где он не нужен.</li>
+        <li><strong>Честные цифры.</strong> Если приложение не знает наверняка, оно так и говорит, а не угадывает.</li>
+        <li><strong>Русский и английский</strong> с первого релиза.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>© 2026 osmosoft · <span data-only="en">Aleksandr Tatarintsev</span><span data-only="ru">Александр Татаринцев</span></span>
+      <span class="footer-links"><a href="mailto:octoosmo@gmail.com">octoosmo@gmail.com</a><a href="https://github.com/OctoOsmo">GitHub</a></span>
+    </footer>
+  </div>
+</body>
+</html>
