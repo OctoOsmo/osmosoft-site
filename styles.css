@@ -305,3 +305,14 @@ html:not(.l-en):not(.l-ru) .lang-switch { display: none; }
 .contact-text h2 { margin: 0 0 6px; }
 .contact .cta { margin: 0; justify-content: flex-end; }
 @media (max-width: 720px) { .contact .cta { justify-content: flex-start; } }
+/* Header: larger, and closer to the hero */
+.shell { padding-top: 28px; }
+nav { margin-bottom: clamp(40px, 6vw, 72px); }
+.brand { gap: 12px; font-size: 1.45rem; letter-spacing: -0.03em; }
+.brand img { width: 36px; height: 36px; }
+.nav-links { gap: 24px; font-size: 1.05rem; }
+.lang-switch { padding: 3px; }
+.lang-switch button { padding: 4px 13px; }
+@media (max-width: 480px) { .brand { font-size: 1.25rem; } .brand img { width: 30px; height: 30px; } }
+@media (max-width: 720px) { .nav-links > a { display: none; } }
+@media (max-width: 900px) { .nav-links { gap: 18px; font-size: 0.98rem; } }
