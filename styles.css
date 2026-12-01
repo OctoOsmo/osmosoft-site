@@ -328,3 +328,5 @@ nav::before {
 }
 html.scrolled nav::before { opacity: 1; }
 .section, .projects, [id] { scroll-margin-top: 84px; }
+/* 100vw includes the scrollbar: clip, which unlike hidden keeps the header sticky */
+html, body { overflow-x: clip; }
