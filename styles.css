@@ -330,3 +330,6 @@ html.scrolled nav::before { opacity: 1; }
 .section, .projects, [id] { scroll-margin-top: 84px; }
 /* 100vw includes the scrollbar: clip, which unlike hidden keeps the header sticky */
 html, body { overflow-x: clip; }
+
+.talk { margin: 6px 0 8px; font-weight: 600; }
+.talk a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
